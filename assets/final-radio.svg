@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 410" role="img" aria-label="Final radio block diagram. M1's tank selects one station and feeds M2's board 1′ through the six-turn link. Board 1′ amplifies RF and detects it, sending audio on OUT to M3's LM386 audio board and speaker, and detector DC on LEVEL to M4's signal meter, whose four LEDs climb as the station gets stronger. Board 1′ runs on three AA cells; the audio board and meter run on four AA cells.">
+  <defs>
+    <marker id="fr-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1.5 9 5 1 8.5" fill="none" stroke="#28302e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="fr-arrow-accent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1.5 9 5 1 8.5" fill="none" stroke="#a44d29" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="Barlow, Arial, sans-serif" fill="#28302e">
+    <!-- M1 -->
+    <rect x="24" y="62" width="176" height="118" rx="6" fill="#f7f7f2" stroke="#d2d5cb" stroke-width="1.5"/>
+    <text x="38" y="88" font-size="19" font-weight="600">M1 · Tank</text>
+    <text x="38" y="114" font-size="15">75-turn coil</text>
+    <text x="38" y="134" font-size="15">20–280 pF capacitor</text>
+    <text x="38" y="160" font-size="13.5" fill="#626963">Selects one station</text>
+    <text x="186" y="52" font-size="12.5" fill="#a44d29" text-anchor="end" font-family="NotebookMono, monospace">TP1</text>
+
+    <!-- M2 -->
+    <rect x="286" y="48" width="238" height="144" rx="6" fill="#f7f7f2" stroke="#d2d5cb" stroke-width="1.5"/>
+    <text x="300" y="74" font-size="19" font-weight="600">M2 · Board 1′</text>
+    <text x="300" y="100" font-size="15">Q1 + Q2 · 2N3904 RF gain</text>
+    <text x="300" y="120" font-size="15">1N4148 detector · 15 kΩ / 3.3 nF</text>
+    <text x="300" y="146" font-size="14"><tspan fill="#a44d29" font-family="NotebookMono, monospace" font-size="12.5">TP2</tspan><tspan dx="8">amplified RF (Q2 collector)</tspan></text>
+    <text x="300" y="168" font-size="14"><tspan fill="#a44d29" font-family="NotebookMono, monospace" font-size="12.5">LEVEL</tspan><tspan dx="8">detector DC, before the 1 µF</tspan></text>
+    <text x="405" y="214" font-size="12.5" fill="#626963" text-anchor="middle" font-family="NotebookMono, monospace">3 × AA · own cells</text>
+
+    <!-- M3 -->
+    <rect x="612" y="62" width="190" height="118" rx="6" fill="#f7f7f2" stroke="#d2d5cb" stroke-width="1.5"/>
+    <text x="626" y="88" font-size="19" font-weight="600">M3 · Audio board</text>
+    <text x="626" y="114" font-size="15">LM386 · gain 200</text>
+    <text x="626" y="134" font-size="15">volume · 100 µH RF choke</text>
+    <text x="626" y="160" font-size="13.5" fill="#626963">Turns OUT into sound</text>
+    <text x="707" y="214" font-size="12.5" fill="#626963" text-anchor="middle" font-family="NotebookMono, monospace">4 × AA · 6 V</text>
+
+    <!-- Speaker -->
+    <g fill="none" stroke="#28302e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="860" y="98" width="22" height="46" rx="1.5"/>
+      <path d="M882 106 910 86v70l-28-20"/>
+      <path d="M922 96q11 12 0 24M931 88q19 20 0 40"/>
+    </g>
+    <text x="900" y="172" font-size="15" text-anchor="middle">Speaker</text>
+    <text x="900" y="190" font-size="13.5" text-anchor="middle" fill="#626963">8 Ω</text>
+
+    <!-- M4 -->
+    <rect x="286" y="254" width="308" height="104" rx="6" fill="#f7f7f2" stroke="#d2d5cb" stroke-width="1.5"/>
+    <text x="300" y="280" font-size="19" font-weight="600">M4 · Signal meter</text>
+    <text x="300" y="305" font-size="15">100 kΩ / 1 µF → LM358 ×11 above VZ</text>
+    <text x="300" y="325" font-size="15">LM339 × 4 comparators · threshold ladder</text>
+    <text x="300" y="345" font-size="13.5" fill="#626963">Four LEDs climb as <tspan fill="#a44d29" font-family="NotebookMono, monospace" font-size="12">LEVEL</tspan> rises</text>
+    <text x="440" y="382" font-size="12.5" fill="#626963" text-anchor="middle" font-family="NotebookMono, monospace">V+ from the audio board · GND shared</text>
+
+    <!-- Signal arrows -->
+    <g fill="none" stroke="#28302e" stroke-width="2" stroke-linecap="round">
+      <path d="M200 121H276" marker-end="url(#fr-arrow)"/>
+      <path d="M524 121H602" marker-end="url(#fr-arrow)"/>
+      <path d="M802 121H848" marker-end="url(#fr-arrow)"/>
+    </g>
+    <path d="M404 192V244" fill="none" stroke="#a44d29" stroke-width="2" stroke-linecap="round" marker-end="url(#fr-arrow-accent)"/>
+
+    <!-- Signal labels -->
+    <text x="240" y="108" font-size="13" text-anchor="middle" fill="#626963">six-turn link → IN</text>
+    <text x="562" y="108" font-size="13" text-anchor="middle" fill="#626963">OUT → OUT</text>
+    <text x="562" y="141" font-size="13" text-anchor="middle" fill="#626963">through 1 µF + volume</text>
+    <text x="416" y="227" font-size="12.5" fill="#a44d29" font-family="NotebookMono, monospace">LEVEL</text>
+
+    <!-- Bottom note -->
+    <text x="490" y="402" font-size="13" text-anchor="middle" fill="#626963">Each board keeps its own cells. Board 1′’s V+ is never jumpered; the audio board’s V+ header pin feeds the meter.</text>
+  </g>
+</svg>

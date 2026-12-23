@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="light"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M3 · Audio &amp; speaker — Radio lab notebook</title>
+<meta name="description" content="Milestone 3: board 1′ soldered onto a dot board, the LM386 audio board, and the radio playing through its speaker. Circuit, build notes, lab record and evidence.">
+<meta name="theme-color" content="#efefe9"><link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css"></head><body data-page="m3">
+<a class="skip-link" href="#circuit">Skip to circuit</a>
+<header class="masthead"><a class="brand" href="#build"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M1 12h5c0-12 6-12 6 0s6 12 6 0 6-12 6 0h11"/></svg><span>Radio <strong>lab notebook</strong></span></a><nav aria-label="Notebook sections"><a href="#build">Overview</a><a href="#circuit">Circuit</a><a href="#record">Lab record</a></nav><span class="course">ELEG103 / LAB 4B</span></header>
+<nav class="milestone-tabs" aria-label="Radio milestones"><a href="index.html">Milestone 1 <span>Tank &amp; detector</span></a><a href="m2.html">Milestone 2 <span>RF amplifier</span></a><a href="m3.html" aria-current="page">Milestone 3 <span>Audio &amp; speaker</span></a><a href="m4.html">Milestone 4 <span>Signal meter</span></a><a href="final.html">Final radio <span>Complete receiver</span></a></nav>
+<main id="build">
+<div class="page-heading"><div><p class="eyebrow">Milestone 03 <span>/</span> LM386 audio amplifier</p><h1>The radio speaks</h1></div><a class="source-link" href="assets/LAB4.pdf#page=6" target="_blank" rel="noopener">Lab brief <span>↗</span><small>Part B · pp. 6–9</small></a></div>
+<section class="circuit-section" id="circuit"><div class="section-heading"><p class="eyebrow">Reference / M3</p><h2>The audio board and the five-pin header</h2><p>Figure 3 from the brief. Board 1′ keeps M2’s circuit on a dot board; the new stage is built around the LM386.</p></div><div class="circuit-layout"><figure class="circuit-figure"><a href="assets/m3-circuit.png" target="_blank" rel="noopener"><img src="assets/m3-circuit.png" width="1674" height="1036" loading="lazy" decoding="async" alt="M3 audio board schematic: five-pin header with IN, OUT, LEVEL, V+ and GND; OUT feeds the 10 kΩ volume control whose wiper passes through 10 kΩ with 2.2 nF to ground into the LM386 inverting input at pin 2; pin 3 has 0.1 µF to ground; pin 6 is 6 V with 0.1 µF; pin 4 is ground; pin 5 drives 47 Ω in parallel with a 100 µH RF choke, 47 nF to ground, then 220 µF into an 8 Ω speaker. Below: LM386 pinout with pins 1 and 8 for gain, 2 inverting input, 3 non-inverting input, 4 ground, 5 output, 6 supply, 7 bypass."></a><figcaption>LAB4, Figure 3, p. 7. Open the drawing for full resolution. The 10 µF gain and bypass capacitors are shown in the pinout note below the schematic.</figcaption></figure><dl class="node-key"><div><dt>IN · OUT · LEVEL · V+ · GND <span>Header</span></dt><dd>The radio’s five connections, with the same names as M2. In M3 only OUT and GND are jumpered between the boards; the audio board’s IN, LEVEL and V+ stay unconnected until M4.</dd></div><div><dt>LM386 <span>Gain 200</span></dt><dd>Pins 1 and 8: 10 µF with + on pin 1 sets the gain to 200 (46 dB). Pin 7: 10 µF to GND, + on pin 7. Pin 6: the four AA cells (6 V) and 0.1 µF to GND at the pin. Pin 2: volume wiper through 10 kΩ with 2.2 nF to GND. Pin 3: 0.1 µF to GND. Pin 4: GND.</dd></div><div><dt>Output <span>Speaker</span></dt><dd>Pin 5 drives 47 Ω in parallel with the 100 µH RF choke, then 47 nF to GND, then 220 µF (+ towards the chip) into the 8 Ω speaker. The 10 kΩ volume control, the 220 µF and the speaker are Part A’s parts.</dd></div></dl></div></section>
+<section class="record-section" id="record">
+<div class="section-heading"><p class="eyebrow">Field notes / M3</p><h2>Our build record</h2><p>The boards are photographed and the speaker output is on video. No M3 measured readings were supplied with them.</p></div>
+<div class="record-grid">
+<div><span class="record-index">01</span><h3>Build notes</h3><p>Two practical points from the brief for this build.</p><small>Recorded below.</small></div>
+<div><span class="record-index">02</span><h3>Measured output</h3><p>No M3 measured readings were supplied with the project files.</p><small>Not recorded.</small></div>
+<div><span class="record-index">03</span><h3>Evidence</h3><p>One video of the speaker output and one photograph of both boards.</p><small>Play the video in place; open the photo at full size.</small></div>
+</div>
+<div class="difficulty-block" id="difficulties">
+<div class="difficulty-heading"><p class="eyebrow">Build notes / M3</p><h3>What to watch on this build</h3><p>No M3 build narrative came with the boards and video. These two points are the ones the brief singles out.</p></div>
+<ul class="difficulty-list">
+<li>
+<span class="difficulty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="7" height="14" rx="1"/><rect x="14" y="5" width="7" height="14" rx="1"/><path d="M10 9h4M10 15h4"/></svg></span>
+<div><strong>Two boards, one signal pair.</strong><p>Only OUT → OUT and GND → GND are jumpered in M3. The audio board’s IN, LEVEL and V+ stay unconnected; V+ is used only in M4, when the signal meter takes its 6 V from the audio board’s cells.</p></div>
+</li>
+<li>
+<span class="difficulty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9.5c2 1.5 2 3.5 0 5M19 7c4 3 4 7 0 10"/></svg></span>
+<div><strong>A tuning-dependent whistle is oscillation.</strong><p>Board 1′ must sit at least 15 cm from the coil and tuning capacitor, with the speaker and its leads away from the tank. If the speaker gives a whistle that changes as you tune, move it away or turn the RF gain control down.</p></div>
+</li>
+</ul>
+</div>
+<div class="evidence-block" id="evidence">
+<div class="evidence-heading"><div><p class="eyebrow">Evidence / M3</p><h3>From the bench</h3></div><p>The team’s video of the speaker output and a photograph of the two soldered boards. The boards photo is shared with the M2 page.</p></div>
+<div class="evidence-gallery">
+<figure class="evidence-item evidence-item--wide">
+<div class="evidence-image evidence-video"><video controls preload="metadata" playsinline poster="assets/video/m3-poster.jpg" width="1280" height="720" aria-label="M3 speaker output video: a close-up of the speaker cone, then the green audio board on the bench."><source src="assets/video/m3-video.mp4" type="video/mp4">Your browser cannot play this video. <a href="assets/video/m3-video.mp4">Open the M3 clip.</a></video></div>
+<figcaption><span class="evidence-index">E.01</span><div class="evidence-copy"><strong>Speaker output</strong><p>The supplied M3 clip (9.8 s, with sound): a close-up of the 8 Ω speaker cone, then the green LM386 audio board on the bench.</p></div></figcaption>
+</figure>
+<figure class="evidence-item evidence-item--portrait">
+<a class="evidence-image" href="assets/evidence/m2-m3-boards.jpeg" target="_blank" rel="noopener"><img src="assets/evidence/m2-m3-boards.jpeg" width="960" height="1280" loading="lazy" decoding="async" alt="Two soldered boards on a wooden desk: a white dot board carrying board 1′ with two transistors and a five-pin header, and a green dot board carrying the LM386 audio board, with a breadboard, cells and a probe alongside."></a>
+<figcaption><span class="evidence-index">E.02</span><div class="evidence-copy"><strong>The two soldered boards</strong><p>Board 1′ on the white dot board and the LM386 audio board on the green dot board, photographed with the breadboard, cells and probe from the bench.</p></div></figcaption>
+</figure>
+</div>
+</div>
+</section>
+</main>
+<footer><span>Radio lab notebook <span class="footer-divider">/</span> M3</span><p>Build details follow LAB4 Part B. Housings and instruments are representative.</p><a href="#build">Back to build ↑</a></footer>
+</body></html>

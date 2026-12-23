@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-23T00:38:30.788Z",
+  "passed": 86,
+  "total": 86,
+  "checks": [
+    {
+      "name": "m2.html: five milestone tabs",
+      "pass": true
+    },
+    {
+      "name": "m2.html: current tab marked",
+      "pass": true
+    },
+    {
+      "name": "m2.html: circuit image loads",
+      "pass": true
+    },
+    {
+      "name": "m2.html: no record box, download button or save status",
+      "pass": true
+    },
+    {
+      "name": "m2.html: evidence items",
+      "pass": true
+    },
+    {
+      "name": "m2.html: evidence images load",
+      "pass": true
+    },
+    {
+      "name": "m2.html: measured tables are static, not inputs",
+      "pass": true
+    },
+    {
+      "name": "m2.html: measured rows only",
+      "pass": true
+    },
+    {
+      "name": "m2.html: table photo removed, one board photo left",
+      "pass": true
+    },
+    {
+      "name": "m2.html: no page errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "m2.html: no horizontal overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "m2.html: no horizontal overflow at 768",
+      "pass": true
+    },
+    {
+      "name": "m2.html: no horizontal overflow at 992",
+      "pass": true
+    },
+    {
+      "name": "m2.html: no horizontal overflow at 1200",
+      "pass": true
+    },
+    {
+      "name": "m2.html: no horizontal overflow at 1440",
+      "pass": true
+    },
+    {
+      "name": "m2.html: no horizontal overflow at 1728",
+      "pass": true
+    },
+    {
+      "name": "m2.html: no horizontal overflow at 1920",
+      "pass": true
+    },
+    {
+      "name": "m3.html: five milestone tabs",
+      "pass": true
+    },
+    {
+      "name": "m3.html: current tab marked",
+      "pass": true
+    },
+    {
+      "name": "m3.html: circuit image loads",
+      "pass": true
+    },
+    {
+      "name": "m3.html: no record box, download button or save status",
+      "pass": true
+    },
+    {
+      "name": "m3.html: top build guide removed",
+      "pass": true
+    },
+    {
+      "name": "m3.html: bottom source note removed",
+      "pass": true
+    },
+    {
+      "name": "m3.html: record section has no tables",
+      "pass": true
+    },
+    {
+      "name": "m3.html: no record script loaded",
+      "pass": true
+    },
+    {
+      "name": "m3.html: evidence items",
+      "pass": true
+    },
+    {
+      "name": "m3.html: evidence images load",
+      "pass": true
+    },
+    {
+      "name": "m3.html: video metadata loaded",
+      "pass": true,
+      "detail": {
+        "w": 1280,
+        "h": 720,
+        "controls": true,
+        "poster": "http://127.0.0.1:53606/assets/video/m3-poster.jpg",
+        "src": "http://127.0.0.1:53606/assets/video/m3-video.mp4"
+      }
+    },
+    {
+      "name": "m3.html: video has controls and poster",
+      "pass": true
+    },
+    {
+      "name": "m3.html: video poster loads",
+      "pass": true
+    },
+    {
+      "name": "m3.html: video fills the full evidence width",
+      "pass": true,
+      "detail": {
+        "vw": 1139.453125,
+        "cw": 1139.6396,
+        "bw": 1155.796875,
+        "bc": 826.1015625,
+        "ic": 826.1015625,
+        "iw": 1155.796875,
+        "gw": 1155.796875
+      }
+    },
+    {
+      "name": "m3.html: no page errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "m3.html: no horizontal overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "m3.html: no horizontal overflow at 768",
+      "pass": true
+    },
+    {
+      "name": "m3.html: no horizontal overflow at 992",
+      "pass": true
+    },
+    {
+      "name": "m3.html: no horizontal overflow at 1200",
+      "pass": true
+    },
+    {
+      "name": "m3.html: no horizontal overflow at 1440",
+      "pass": true
+    },
+    {
+      "name": "m3.html: no horizontal overflow at 1728",
+      "pass": true
+    },
+    {
+      "name": "m3.html: no horizontal overflow at 1920",
+      "pass": true
+    },
+    {
+      "name": "m4.html: five milestone tabs",
+      "pass": true
+    },
+    {
+      "name": "m4.html: current tab marked",
+      "pass": true
+    },
+    {
+      "name": "m4.html: circuit image loads",
+      "pass": true
+    },
+    {
+      "name": "m4.html: no record box, download button or save status",
+      "pass": true
+    },
+    {
+      "name": "m4.html: top build guide removed",
+      "pass": true
+    },
+    {
+      "name": "m4.html: bottom source note removed",
+      "pass": true
+    },
+    {
+      "name": "m4.html: record section has no tables",
+      "pass": true
+    },
+    {
+      "name": "m4.html: no record script loaded",
+      "pass": true
+    },
+    {
+      "name": "m4.html: evidence items",
+      "pass": true
+    },
+    {
+      "name": "m4.html: evidence images load",
+      "pass": true
+    },
+    {
+      "name": "m4.html: video metadata loaded",
+      "pass": true,
+      "detail": {
+        "w": 1024,
+        "h": 576,
+        "controls": true,
+        "poster": "http://127.0.0.1:53606/assets/video/m4-poster.jpg",
+        "src": "http://127.0.0.1:53606/assets/video/m4-video.mp4"
+      }
+    },
+    {
+      "name": "m4.html: video has controls and poster",
+      "pass": true
+    },
+    {
+      "name": "m4.html: video poster loads",
+      "pass": true
+    },
+    {
+      "name": "m4.html: video fills the full evidence width",
+      "pass": true,
+      "detail": {
+        "vw": 1139.453125,
+        "cw": 1139.6396,
+        "bw": 1155.796875,
+        "bc": 826.1015625,
+        "ic": 826.1015625,
+        "iw": 1155.796875,
+        "gw": 1155.796875
+      }
+    },
+    {
+      "name": "m4.html: no page errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "m4.html: no horizontal overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "m4.html: no horizontal overflow at 768",
+      "pass": true
+    },
+    {
+      "name": "m4.html: no horizontal overflow at 992",
+      "pass": true
+    },
+    {
+      "name": "m4.html: no horizontal overflow at 1200",
+      "pass": true
+    },
+    {
+      "name": "m4.html: no horizontal overflow at 1440",
+      "pass": true
+    },
+    {
+      "name": "m4.html: no horizontal overflow at 1728",
+      "pass": true
+    },
+    {
+      "name": "m4.html: no horizontal overflow at 1920",
+      "pass": true
+    },
+    {
+      "name": "final.html: five milestone tabs",
+      "pass": true
+    },
+    {
+      "name": "final.html: current tab marked",
+      "pass": true
+    },
+    {
+      "name": "final.html: circuit image loads",
+      "pass": true
+    },
+    {
+      "name": "final.html: no record box, download button or save status",
+      "pass": true
+    },
+    {
+      "name": "final.html: top build guide removed",
+      "pass": true
+    },
+    {
+      "name": "final.html: bottom source note removed",
+      "pass": true
+    },
+    {
+      "name": "final.html: record section has no tables",
+      "pass": true
+    },
+    {
+      "name": "final.html: no record script loaded",
+      "pass": true
+    },
+    {
+      "name": "final.html: evidence items",
+      "pass": true
+    },
+    {
+      "name": "final.html: evidence images load",
+      "pass": true
+    },
+    {
+      "name": "final.html: video metadata loaded",
+      "pass": true,
+      "detail": {
+        "w": 720,
+        "h": 1280,
+        "controls": true,
+        "poster": "http://127.0.0.1:53606/assets/video/final-radio-poster.jpg",
+        "src": "http://127.0.0.1:53606/assets/video/final-radio-video.mp4"
+      }
+    },
+    {
+      "name": "final.html: video has controls and poster",
+      "pass": true
+    },
+    {
+      "name": "final.html: video poster loads",
+      "pass": true
+    },
+    {
+      "name": "final.html: portrait video is smaller and centered",
+      "pass": true,
+      "detail": {
+        "vw": 366.59375,
+        "cw": 366.6396,
+        "bw": 382.9375,
+        "bc": 826.09375,
+        "ic": 826.1015625,
+        "iw": 1155.796875,
+        "gw": 1155.796875
+      }
+    },
+    {
+      "name": "final.html: checklist and station log removed",
+      "pass": true
+    },
+    {
+      "name": "final.html: module summary table remains",
+      "pass": true
+    },
+    {
+      "name": "final.html: no page errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "final.html: no horizontal overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "final.html: no horizontal overflow at 768",
+      "pass": true
+    },
+    {
+      "name": "final.html: no horizontal overflow at 992",
+      "pass": true
+    },
+    {
+      "name": "final.html: no horizontal overflow at 1200",
+      "pass": true
+    },
+    {
+      "name": "final.html: no horizontal overflow at 1440",
+      "pass": true
+    },
+    {
+      "name": "final.html: no horizontal overflow at 1728",
+      "pass": true
+    },
+    {
+      "name": "final.html: no horizontal overflow at 1920",
+      "pass": true
+    },
+    {
+      "name": "No uncaught test errors",
+      "pass": true,
+      "detail": []
+    }
+  ]
+}

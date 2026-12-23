@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="light"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M4 · Signal meter — Radio lab notebook</title>
+<meta name="description" content="Milestone 4: a four-LED signal meter for the radio, built from an LM358 amplifier and four LM339 comparators. Circuit, build notes, lab record and evidence.">
+<meta name="theme-color" content="#efefe9"><link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css"></head><body data-page="m4">
+<a class="skip-link" href="#circuit">Skip to circuit</a>
+<header class="masthead"><a class="brand" href="#build"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M1 12h5c0-12 6-12 6 0s6 12 6 0 6-12 6 0h11"/></svg><span>Radio <strong>lab notebook</strong></span></a><nav aria-label="Notebook sections"><a href="#build">Overview</a><a href="#circuit">Circuit</a><a href="#record">Lab record</a></nav><span class="course">ELEG103 / LAB 5B</span></header>
+<nav class="milestone-tabs" aria-label="Radio milestones"><a href="index.html">Milestone 1 <span>Tank &amp; detector</span></a><a href="m2.html">Milestone 2 <span>RF amplifier</span></a><a href="m3.html">Milestone 3 <span>Audio &amp; speaker</span></a><a href="m4.html" aria-current="page">Milestone 4 <span>Signal meter</span></a><a href="final.html">Final radio <span>Complete receiver</span></a></nav>
+<main id="build">
+<div class="page-heading"><div><p class="eyebrow">Milestone 04 <span>/</span> Four-LED signal meter</p><h1>The signal meter</h1></div><a class="source-link" href="assets/LAB5.pdf#page=6" target="_blank" rel="noopener">Lab brief <span>↗</span><small>Part B · pp. 6–8</small></a></div>
+<section class="circuit-section" id="circuit"><div class="section-heading"><p class="eyebrow">Reference / M4</p><h2>From LEVEL to four LEDs</h2><p>Figure 3 from the brief: smoothing, the LED zero, a gain of 11 and four comparators sharing one threshold ladder.</p></div><div class="circuit-layout"><figure class="circuit-figure"><a href="assets/m4-circuit.png" target="_blank" rel="noopener"><img src="assets/m4-circuit.png" width="1847" height="740" loading="lazy" decoding="async" alt="M4 signal meter schematic: V+ 6 V and GND rails. A 1 kΩ resistor feeds a red reference LED; 6.8 kΩ and a 15 kΩ zero potentiometer divide the LED drop, buffered by follower A1 to VZ. LEVEL passes through 100 kΩ with 1 µF to ground into A2, which with 10 kΩ and 100 kΩ feedback gives vM = 11 LEVEL − 10 VZ. A ladder of 68 kΩ, 39 kΩ, 22 kΩ, 10 kΩ and 10 kΩ sets taps T4, T3, T2 and T1; four LM339 comparators compare Tk on + with vM on − and pull down to light LEDk through 1 kΩ from V+."></a><figcaption>LAB5, Figure 3, p. 6. Open the drawing for full resolution. The right-hand dashed box is one of the LM339’s four identical comparators.</figcaption></figure><dl class="node-key"><div><dt>LEVEL → vM <span>Smoothed and amplified</span></dt><dd>LEVEL is smoothed by 100 kΩ and 1 µF (τ = 0.1 s), then A2 amplifies it by 11 above the zero VZ: vM = 11 × LEVEL − 10 × VZ. The 100 kΩ feedback resistor and 10 kΩ give a non-inverting gain of 1 + 100 kΩ / 10 kΩ = 11.</dd></div><div><dt>VZ <span>Zero from the red LED</span></dt><dd>A 1 kΩ resistor from 6 V lights the red LED at about 1.8 V; 6.8 kΩ and the 15 kΩ zero potentiometer divide that drop, and A1 (a follower) copies the wiper to VZ. Nominally the wiper spans 0 to 1.24 V (15 / 21.8 of 1.8 V). At LEVEL = 1.06 V, vM = 0.2 V needs VZ = 1.146 V.</dd></div><div><dt>T1–T4 <span>Threshold ladder</span></dt><dd>Five resistors from 6 V — 68 kΩ, 39 kΩ, 22 kΩ, 10 kΩ, 10 kΩ — put the four taps at 10/149, 20/149, 42/149 and 81/149 of the supply: about 0.40, 0.81, 1.69 and 3.26 V at 6 V. Comparator k pulls its output low and lights LED k through 1 kΩ when vM rises above Tk.</dd></div></dl></div></section>
+<section class="record-section" id="record">
+<div class="section-heading"><p class="eyebrow">Field notes / M4</p><h2>Our build record</h2><p>The meter board is photographed and its operation is on video. No M4 measured readings were supplied with them.</p></div>
+<div class="record-grid">
+<div><span class="record-index">01</span><h3>Build notes</h3><p>Two supply and reference points from the brief for this build.</p><small>Recorded below.</small></div>
+<div><span class="record-index">02</span><h3>Measured output</h3><p>No M4 measured readings were supplied with the project files.</p><small>Not recorded.</small></div>
+<div><span class="record-index">03</span><h3>Evidence</h3><p>One video of the meter on the bench and one photograph of the soldered board.</p><small>Play the video in place; open the photo at full size.</small></div>
+</div>
+<div class="difficulty-block" id="difficulties">
+<div class="difficulty-heading"><p class="eyebrow">Build notes / M4</p><h3>What to watch on this build</h3><p>No M4 build narrative came with the board and video. These two points are the ones the brief singles out.</p></div>
+<ul class="difficulty-list">
+<li>
+<span class="difficulty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 8h8M8 12h3M8 16h5"/><circle cx="16" cy="14" r="1"/></svg></span>
+<div><strong>Board 1′’s V+ is never jumpered.</strong><p>The meter takes its V+ from the audio board’s header, linked to its four cells underneath, and LEVEL and GND from board 1′. Jumpering board 1′’s V+ would tie its three cells to the audio board’s four.</p></div>
+</li>
+<li>
+<span class="difficulty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M6 16l4-6 3 3 5-8"/><circle cx="18" cy="5" r="1.4"/><path d="M6 20V8"/></svg></span>
+<div><strong>Take the zero from the LED, not the cells.</strong><p>The cells fall as they age, and a zero divided straight from them would fall too; every fall is multiplied by 10 at vM. The red LED’s drop hardly moves, and the LED doubles as the meter’s power light.</p></div>
+</li>
+</ul>
+</div>
+<div class="evidence-block" id="evidence">
+<div class="evidence-heading"><div><p class="eyebrow">Evidence / M4</p><h3>From the bench</h3></div><p>The team’s video of the meter on the bench and a photograph of the soldered board.</p></div>
+<div class="evidence-gallery">
+<figure class="evidence-item evidence-item--wide">
+<div class="evidence-image evidence-video"><video controls preload="metadata" playsinline poster="assets/video/m4-poster.jpg" width="1024" height="576" aria-label="M4 signal meter video: the green meter board on a desk beside a breadboard stand-in; the red reference LED is lit and the meter LEDs light and go out as the potentiometer is turned."><source src="assets/video/m4-video.mp4" type="video/mp4">Your browser cannot play this video. <a href="assets/video/m4-video.mp4">Open the M4 clip.</a></video></div>
+<figcaption><span class="evidence-index">E.01</span><div class="evidence-copy"><strong>Meter and stand-in on the bench</strong><p>The green meter board beside the breadboard stand-in. The red reference LED is lit; as the 10 kΩ potentiometer on the breadboard is turned, the meter LEDs light in turn and go out again. 8.9 s, with sound.</p></div></figcaption>
+</figure>
+<figure class="evidence-item evidence-item--portrait">
+<a class="evidence-image" href="assets/evidence/m4-circuit.jpeg" target="_blank" rel="noopener"><img src="assets/evidence/m4-circuit.jpeg" width="960" height="1280" loading="lazy" decoding="async" alt="Soldered signal meter on a green dot board: a 14-pin LM339 in its socket below four meter LEDs coloured green, green, yellow and red; an 8-pin LM358 and a red reference LED to the left; a resistor ladder and jumper wires on the header at the lower edge."></a>
+<figcaption><span class="evidence-index">E.02</span><div class="evidence-copy"><strong>The soldered signal meter</strong><p>Green dot board: the 14-pin LM339 in its socket below the four meter LEDs (green, green, yellow, red), the 8-pin LM358 in its socket and the red reference LED to the left, with jumper wires on the header at the lower edge.</p></div></figcaption>
+</figure>
+</div>
+</div>
+</section>
+</main>
+<footer><span>Radio lab notebook <span class="footer-divider">/</span> M4</span><p>Build details follow LAB5 Part B. Housings and instruments are representative.</p><a href="#build">Back to build ↑</a></footer>
+</body></html>
